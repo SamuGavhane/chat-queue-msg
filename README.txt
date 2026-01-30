@@ -1,0 +1,1 @@
+A simple Python project demonstrating sender–receiver communication using a FIFO queue.
